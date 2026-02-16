@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div class="navbar">
+      <div class="logo">
+        <img src="Spotify_Primary_Logo_RGB_White.png" alt="Spotify Logo" />
+      </div>
+
+      <div class="searchbar">
+        <button class="home-btn">
+          <img src="/icons8-home-48.png" alt="Home" />
+        </button>
+        <input type="text" placeholder="What do you want to play?" />
+      </div>
+
+      <div class="profile">
+        <button class="avatar">A</button>
+      </div>
+    </div>
+
+    <!-- Main Part -->
+
+    <div class="main-container">
+      <div class="left-container">
+        <div class="headerpart">
+          <div class="header-content">
+            <h1>Your Library</h1>
+            <button>
+              <span>+</span>
+              <p>Create</p>
+            </button>
+          </div>
+        </div>
+
+        <div class="leftcards">
+          <span>Create Your first playlist</span>
+          <p>Its easy, we'll help you</p>
+          <button><span>Create Playlist</span></button>
+        </div>
+
+        <div class="leftcards">
+          <span>Let's find some podcasts to follow</span>
+          <p>We'll keep you updated on new episodes</p>
+          <button><span>Browse podcasts</span></button>
+        </div>
+      </div>
+      <div class="right-container">
+        <h2 class="section-title">Browse all</h2>
+
+        <div class="cards-grid">
+          <div class="card fein" data-song="songs/Fein.mp3">Fein</div>
+
+          <div class="card highest" data-song="songs/HIGHEST IN THE ROOM.mp3">
+            HIGHEST IN THE ROOM
+          </div>
+          <div class="card blind" data-song="songs/Blinding Lights.mp3">
+            Blinding Lights
+          </div>
+          <div class="card save" data-song="songs/Save Your Tears.mp3">
+            Save Your Tears
+          </div>
+          <div class="card violet" data-song="songs/STAY.mp3">STAY</div>
+          <div class="card gray" data-song="songs/Swae Lee - Sunflower.mp3">
+            Swae Lee - Sunflower
+          </div>
+          <div class="card blue">Made For You</div>
+          <div class="card olive">New Releases</div>
+          <div class="card magenta">Hindi</div>
+          <div class="card orange">Telugu</div>
+          <div class="card violet">Punjabi</div>
+          <div class="card gray">Charts</div>
+          <div class="card blue">Made For You</div>
+          <div class="card olive">New Releases</div>
+          <div class="card magenta">Hindi</div>
+          <div class="card orange">Telugu</div>
+          <div class="card violet">Punjabi</div>
+          <div class="card gray">Charts</div>
+          <div class="card blue">Made For You</div>
+          <div class="card olive">New Releases</div>
+          <div class="card magenta">Hindi</div>
+          <div class="card orange">Telugu</div>
+          <div class="card violet">Punjabi</div>
+          <div class="card gray">Charts</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer part -->
+    <footer>
+      <div class="player">
+        <div id="songName">No song playing</div>
+
+        <div class="play">
+          <button id="playPause">▶</button>
+        </div>
+
+        <input type="range" id="progress" value="0" />
+
+        <span id="currentTime">0:00</span> /
+        <span id="duration">0:00</span>
+
+        <input type="range" id="volume" min="0" max="1" step="0.01" value="1" />
+      </div>
+    </footer>
+
+    <audio id="audioPlayer"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
